@@ -1,16 +1,105 @@
-# React + Vite
+# 📝 AppwriteBlog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AppwriteBlog is a modern full-stack blogging platform built with **React.js**, **Redux Toolkit**, and **Appwrite**. It enables users to securely create, edit, publish, and manage blog posts with a clean, responsive interface and a rich text editor.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🔐 User Authentication (Sign Up, Login, Logout)
+- ✍️ Rich Text Editor using TinyMCE
+- 📝 Create, Edit, and Delete Blog Posts
+- 🖼️ Image Upload and Storage with Appwrite
+- 📚 View Published Articles
+- 🔍 Dynamic Routing with React Router
+- ⚡ State Management using Redux Toolkit
+- 📱 Fully Responsive UI
+- ☁️ Backend powered by Appwrite
+- 🌐 Deployed on Vercel
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
+- React.js
+- Redux Toolkit
+- React Router DOM
+- TinyMCE
+- HTML
+- CSS
+- JavaScript (ES6+)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend & Services
+- Appwrite
+- Appwrite Authentication
+- Appwrite Database
+- Appwrite Storage
+
+### Deployment
+- Vercel
+
+---
+
+## 📂 Project Structure
+
+```
+AppwriteBlog/
+│── src/
+│   ├── appwrite/
+│   ├── components/
+│   ├── conf/
+│   ├── pages/
+│   ├── store/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── public/
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/your-username/AppwriteBlog.git
+```
+
+Navigate to the project directory
+
+```bash
+cd AppwriteBlog
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Start the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌟 Future Improvements
+
+- Dark Mode
+- Like & Comment System
+- Search Blogs
+- Categories & Tags
+- User Profiles
+- Bookmark Articles
+- Pagination
+- Blog Analytics
+
+---
+
+## 👩‍💻 Author
+
+**Trishna Verma**
